@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form>
+        <h2>Student Registration</h2>
+        <table>
+            <tr>
+                <td><label>Name</label></td>
+                <td><input type="text" name="name" id="text"></td>
+            </tr>
+            <tr>
+                <td><label>Age</label></td>
+                <td><input type="number"></td>
+            </tr>
+            <tr>
+                <td><label>DOB</label></td>
+                <td><input type="date"></td>
+            </tr>
+            <tr>
+                <td><label>Email ID</label></td>
+                <td><input type="email"></td>
+            </tr>
+            <tr>
+                <td><label>Year</label></td>
+                <td><input type="number"></td>
+            </tr>
+            <tr>
+                <td><label>Dept</label></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td><label>Gender</label></td>
+                <td>
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                    <input type="radio" name="gender" value="Others"> Others
+                </td>
+            </tr>                                          
+            <tr>
+                <td><input type="submit" value="Submit"></td>
+                <td><input type="reset" value="Clear Form"></td>
+            </tr>
+        </table>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
